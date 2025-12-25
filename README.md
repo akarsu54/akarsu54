@@ -34,19 +34,17 @@ My goal is to become a well-rounded software engineer capable of contributing to
 
 ### 📈 GitHub Stats:
 <p align="center">
-  <table>
+  <table align="center">
     <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=Akarsu&show_icons=true&theme=radical" alt="Akarsu's stats" />
+      <td align="center">
+        <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Akarsu&show_icons=true&theme=radical" alt="Akarsu Stats" />
       </td>
-      <td>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Akarsu&theme=radical" alt="Akarsu's streak" />
+      <td align="center">
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Akarsu&theme=radical" />
       </td>
     </tr>
   </table>
 </p>
-
-
 ---
 
 ### 🎧 I'm Listening Right Now
@@ -67,7 +65,6 @@ My goal is to become a well-rounded software engineer capable of contributing to
   <a href="mailto:ensarakarsu0@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </p>
-
   </td>
     <td align="center"  width="30%" >
       <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmFqMWkxdzlqenpqbjFhdTBxNGo1bHl6aXVlMXd2enB4dzB4cGNmYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LKvHJSPgCj4BjF1F5e/giphy.gif" width="100%" /><br />
